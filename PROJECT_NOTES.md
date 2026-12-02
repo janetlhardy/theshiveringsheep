@@ -4,7 +4,10 @@
 - **Business name:** The Shivering Sheep
 - **Products:** Hand-knit and felted bags and purses
 - **Physical location:** Victoria, BC
-- **Selling channels:** To be decided
+- **Selling channels:** Website (display only) + in person at shows. Card payments at shows go through
+  the **We're Cured! Shopify POS** as a **Custom sale** named "Sheep – bag name" (decided 2026-12-01;
+  no separate payment account). Customers' card statements say WE'RE CURED!, so a sign by the reader
+  explains it. Bring a cash float and accept e-transfers as backup
 - **Instagram:** @the_shivering_sheep
 - **Website email:** janet@theshiveringsheep.ca
 
@@ -68,6 +71,7 @@ For the **December craft show**. Files are in `print-materials/`, kept off the p
 |---|---|---|
 | Business cards | 3.5 × 2 in, **double-sided** | `business-cards.pdf` |
 | Booth banner | Vinyl banner **6 ft × 2 ft**, hemmed with grommets | `booth-banner.pdf` |
+| Show price list (print at home) | Letter, 7 pages: every bag with photo, price, sold box, plus blank rows and a sign for the card reader | `show-price-list.pdf` (rebuild from `show-price-list.html` if bags or prices change) |
 
 Both match the website — Caveat wordmark in the pink/purple/turquoise gradient on `#0D0020`.
 
