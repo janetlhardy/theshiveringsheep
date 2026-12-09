@@ -88,6 +88,25 @@ continued. Worth remembering before suggesting any more marketing spend here.
 
 ---
 
+## Booth layout for shows (planned 2026-12-09)
+
+First time showing the bags, at the December 2026 gift show. Booth about **8 ft along the aisle × 6 ft deep**.
+
+- **Shallow V, open to the aisle:** the four black grid walls (6 ft × 2 ft, very steady on their own,
+  no zip ties needed) stand two per side, angled forward from the back centre about a third of the way
+  towards the front. Each panel can sit slightly apart or overlap the next, so the feet (8 in front
+  and back) don't bump. Keep gaps small so shoppers don't see through to the bins.
+- **Banner** hangs on the back wall, above the point of the V.
+- **No venue table.** A table across the front would put the totes out of reach, and felted bags
+  sell by touch.
+- **Totes** hang one per S-hook, never overlapping, about 2 across × 3 down per panel. **Purses** sit
+  on grid shelves at waist to eye height, stuffed so they stand. Nothing in the bottom foot.
+- **Show about half the bags**, arranged by colour like a rainbow; restock from bins hidden in the back
+  corners behind the V (drape the black tablecloth over them).
+- Bright carpet in the middle; Janet at a front corner with the card reader and the price list.
+  Bring a mirror. Price tags on every bag. Mark the grid feet so no one trips.
+- Practise once at home on an 8 × 6 ft area taped out on the floor.
+
 ## Outstanding To-Dos
 - [x] Decide on products/business focus
 - [x] Build website
