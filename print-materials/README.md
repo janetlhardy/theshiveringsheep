@@ -15,6 +15,8 @@ _This folder is kept off the public website._
 | `business-card-front.png`, `business-card-back.png` | The same two sides as 300 dpi images, if a site handles a PDF badly | 3.5 × 2 in | — |
 | `booth-banner.pdf` | **The file you upload** | 72 × 24 in trimmed (file is 72.5 × 24.5 with bleed) | Vinyl banner, **6 ft × 2 ft**, hemmed with grommets |
 | `booth-banner.jpg` | The same banner as an image, if a site won't take the PDF | 72 × 24 in | — |
+| `table-sign-print-at-home.pdf` | **Table sign with the QR code**, at actual size on a letter page with cut marks | 5 × 7 in | Print at home on card stock, then cut |
+| `table-sign.pdf` | The same sign with bleed, if you ever want it printed professionally | 5 × 7 in (file is 5.25 × 7.25) | 5 × 7 flat card |
 
 The `.html` files are the editable source. **Edit those, then run `python3 build.py`** — it
 regenerates every PDF and PNG in one go. Never edit a PDF directly; the next build would overwrite
@@ -44,6 +46,17 @@ came on a white studio background and each bag sat in a visible pale rectangle. 
 made them properly transparent the panel was only adding dead space, so the bags went straight onto
 the dark with a soft pool of light behind them. **No QR code**, deliberately: hung behind a table it sits too far away for a phone
 to focus on, so it would be decoration pretending to be useful.
+
+**The table sign** (added 2026-12-10, for the December gift show). The QR code goes to
+`theshiveringsheep.ca`, so someone who's undecided can look at every bag again later, then email to
+have one set aside. It stands within arm's reach (in a 5 × 7 photo holder or propped up), which is
+the only place a QR actually works; that's why the banner doesn't have one. **No Instagram** on it,
+for the same reason as the card. The QR is drawn as vector squares, made with the Mac's own QR
+generator at the highest error-correction level, and test-scanned: it still scans if a corner gets
+scuffed.
+
+**To print it at home:** open `table-sign-print-at-home.pdf`, print on **letter card stock** at
+**Actual size / 100%** (not "Fit to page"), then cut along the lines the corner marks point to.
 
 ## Ordering from VistaPrint
 

@@ -9,8 +9,12 @@ Produces, from `business-cards.html`:
     business-cards.pdf                 ← both sides in one 2-page file, if ever wanted
     business-cards.png                 ← preview of both
 
-and from `booth-banner.html`:
+from `booth-banner.html`:
     booth-banner.pdf / .png / .jpg
+
+and from `table-sign.html` (the 5 x 7 QR sign for the table):
+    table-sign.pdf                     ← 5.25 x 7.25 in with bleed, to order printed
+    table-sign-print-at-home.pdf       ← the sign at actual size on letter, with cut marks
 
 The single-sided files exist because VistaPrint's business-card flow asks for
 the front and the back separately. Handing it a 2-page PDF leaves you trying to
@@ -81,4 +85,9 @@ if __name__ == "__main__":
                     "booth-banner.png", "--out", "booth-banner.jpg"],
                    cwd=HERE, capture_output=True)
     print("  booth-banner.jpg")
+    print("table sign:")
+    to_pdf("table-sign.html", "table-sign.pdf")
+    chrome("--no-pdf-header-footer", "--print-to-pdf=table-sign-print-at-home.pdf",
+           f"file://{os.path.join(HERE, 'table-sign.html')}#letter")
+    print("  table-sign-print-at-home.pdf")
     print("done.")

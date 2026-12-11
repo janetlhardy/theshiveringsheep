@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8" />
+<title>The Shivering Sheep Table Sign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Boogaloo&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet" />
+<style>
+  /* ────────────────────────────────────────────────────────────────
+     The Shivering Sheep — 5 x 7 in table sign with the QR code.
+     Same look as the business cards and banner: Caveat wordmark in the
+     pink -> purple -> turquoise gradient, Boogaloo, Nunito, on #0D0020.
+
+     Two ways to output it (build.py does both):
+       table-sign.html            -> 5.25 x 7.25 in (5 x 7 trim + bleed), to order printed
+       table-sign.html#letter     -> the sign at actual size on letter paper,
+                                     with cut marks, to print at home
+     The QR is drawn as vector squares, made with macOS's own QR generator at
+     the highest error-correction level and test-scanned. It encodes
+     https://theshiveringsheep.ca
+     ──────────────────────────────────────────────────────────────── */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root{
+    --pink:#FF1493; --purple:#9B30FF; --turquoise:#00CED1;
+    --yellow:#FFD700; --dark:#0D0020;
+  }
+  html,body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; background:#fff; }
+  @page { size:5.25in 7.25in; margin:0; }
+
+  .sign{
+    position:relative; width:5.25in; height:7.25in; overflow:hidden;
+    background:var(--dark); color:#fff; font-family:'Nunito',sans-serif;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center;
+  }
+  /* the same radial glow as the website's hero and the card front */
+  .glow{ position:absolute; inset:0; z-index:0;
+    background:radial-gradient(ellipse 90% 60% at 50% 18%, #2D004D 0%, var(--dark) 70%); }
+  .sheep{ position:absolute; z-index:1; right:-.3in; bottom:-.5in;
+    font-size:2.6in; line-height:1; opacity:.05; }
+
+  /* content stays well inside the trim line, so nothing is lost when it's cut */
+  .safe{ position:relative; z-index:3; padding:0 .4in; width:100%; }
+
+  .wordmark{
+    font-family:'Caveat',cursive; font-weight:700; line-height:.95; font-size:46pt;
+    /* inline-block: otherwise the letters only pick up the middle of the gradient */
+    display:inline-block;
+    background:linear-gradient(115deg,var(--pink) 4%,var(--purple) 52%,var(--turquoise) 96%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+  }
+  .rule{ width:2.4in; height:4px; margin:8pt auto 0; border-radius:4px;
+    background:linear-gradient(90deg,var(--pink),var(--purple),var(--turquoise)); }
+  .pitch{ font-weight:800; font-size:12pt; line-height:1.45; margin-top:12pt; }
+  .pitch b{ color:var(--yellow); font-weight:800; }
+  .cta{ font-family:'Boogaloo',cursive; font-size:19pt; letter-spacing:.04em;
+    color:var(--turquoise); margin-top:12pt; }
+  .qr-panel{ background:#fff; border-radius:.16in; padding:.18in; display:inline-block; margin-top:6pt; }
+  .qrsvg{ display:block; width:2.3in; height:2.3in; }
+  .url{ font-family:'Boogaloo',cursive; font-size:19pt; margin-top:10pt; letter-spacing:.02em; }
+  .email{ font-weight:800; font-size:11.5pt; margin-top:3pt; color:var(--pink); }
+  .footnote{ font-weight:600; font-size:9pt; margin-top:10pt; color:rgba(255,255,255,.8);
+    letter-spacing:.08em; text-transform:uppercase; }
+
+  /* ---- #letter: actual size on letter paper, with cut marks ---- */
+  body.letter .page{ position:relative; width:8.5in; height:11in; }
+  body.letter .sign{ position:absolute; left:1.625in; top:1.875in; }
+  body.letter .mark{ position:absolute; background:#000; }
+  body.letter .hint{ position:absolute; left:0; right:0; top:10.05in; text-align:center;
+    font:600 10pt 'Nunito',sans-serif; color:#555; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="sign">
+    <div class="glow"></div><div class="sheep">&#x1F411;</div>
+    <div class="safe">
+      <div class="wordmark">The Shivering<br>Sheep</div>
+      <div class="rule"></div>
+      <div class="pitch">Still deciding? Hands full?<br><b>Every bag is on the website.</b><br>Email me and I&rsquo;ll set yours aside.</div>
+      <div class="cta">Scan to see them all</div>
+      <div class="qr-panel"><svg class="qrsvg" viewBox="0 0 33 33" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="QR code linking to theshiveringsheep.ca"><path d="M0 0h7v1h-7zM11 0h4v1h-4zM16 0h7v1h-7zM24 0h1v1h-1zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h2v1h-2zM19 1h1v1h-1zM21 1h2v1h-2zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h2v1h-2zM13 2h4v1h-4zM19 2h1v1h-1zM21 2h2v1h-2zM24 2h1v1h-1zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM13 3h3v1h-3zM19 3h6v1h-6zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM11 4h4v1h-4zM17 4h1v1h-1zM19 4h6v1h-6zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h3v1h-3zM16 5h1v1h-1zM18 5h3v1h-3zM22 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM9 7h2v1h-2zM12 7h1v1h-1zM17 7h2v1h-2zM20 7h1v1h-1zM22 7h1v1h-1zM2 8h1v1h-1zM5 8h9v1h-9zM15 8h4v1h-4zM20 8h1v1h-1zM23 8h3v1h-3zM27 8h5v1h-5zM2 9h4v1h-4zM9 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM20 9h8v1h-8zM30 9h1v1h-1zM32 9h1v1h-1zM0 10h3v1h-3zM4 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h4v1h-4zM16 10h4v1h-4zM23 10h1v1h-1zM25 10h4v1h-4zM30 10h1v1h-1zM32 10h1v1h-1zM0 11h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM15 11h1v1h-1zM18 11h4v1h-4zM24 11h4v1h-4zM29 11h1v1h-1zM1 12h3v1h-3zM5 12h4v1h-4zM11 12h2v1h-2zM16 12h2v1h-2zM19 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM26 12h4v1h-4zM32 12h1v1h-1zM2 13h4v1h-4zM7 13h3v1h-3zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h2v1h-2zM21 13h1v1h-1zM23 13h2v1h-2zM26 13h3v1h-3zM32 13h1v1h-1zM2 14h2v1h-2zM6 14h2v1h-2zM9 14h1v1h-1zM12 14h4v1h-4zM17 14h1v1h-1zM19 14h2v1h-2zM23 14h1v1h-1zM25 14h3v1h-3zM32 14h1v1h-1zM1 15h2v1h-2zM5 15h1v1h-1zM7 15h1v1h-1zM9 15h2v1h-2zM12 15h1v1h-1zM15 15h1v1h-1zM18 15h3v1h-3zM22 15h1v1h-1zM25 15h5v1h-5zM0 16h5v1h-5zM6 16h1v1h-1zM8 16h3v1h-3zM13 16h1v1h-1zM16 16h1v1h-1zM19 16h2v1h-2zM22 16h1v1h-1zM26 16h1v1h-1zM29 16h1v1h-1zM1 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM18 17h3v1h-3zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h1v1h-1zM32 17h1v1h-1zM1 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM9 18h3v1h-3zM13 18h2v1h-2zM16 18h3v1h-3zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h2v1h-2zM29 18h2v1h-2zM32 18h1v1h-1zM0 19h3v1h-3zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h3v1h-3zM13 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM22 19h2v1h-2zM25 19h1v1h-1zM27 19h1v1h-1zM29 19h1v1h-1zM32 19h1v1h-1zM2 20h1v1h-1zM6 20h2v1h-2zM10 20h1v1h-1zM12 20h3v1h-3zM17 20h1v1h-1zM23 20h4v1h-4zM4 21h2v1h-2zM8 21h4v1h-4zM13 21h2v1h-2zM16 21h1v1h-1zM18 21h1v1h-1zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM0 22h2v1h-2zM3 22h8v1h-8zM12 22h1v1h-1zM14 22h3v1h-3zM18 22h1v1h-1zM20 22h3v1h-3zM24 22h3v1h-3zM28 22h3v1h-3zM32 22h1v1h-1zM2 23h1v1h-1zM7 23h3v1h-3zM11 23h1v1h-1zM15 23h1v1h-1zM18 23h1v1h-1zM23 23h2v1h-2zM27 23h1v1h-1zM29 23h1v1h-1zM32 23h1v1h-1zM0 24h14v1h-14zM15 24h1v1h-1zM17 24h1v1h-1zM19 24h2v1h-2zM22 24h1v1h-1zM24 24h6v1h-6zM31 24h2v1h-2zM8 25h1v1h-1zM11 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM24 25h1v1h-1zM28 25h5v1h-5zM0 26h7v1h-7zM8 26h2v1h-2zM11 26h2v1h-2zM15 26h1v1h-1zM17 26h6v1h-6zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h2v1h-2zM32 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h4v1h-4zM13 27h1v1h-1zM15 27h1v1h-1zM18 27h2v1h-2zM22 27h3v1h-3zM28 27h2v1h-2zM31 27h2v1h-2zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM16 28h2v1h-2zM19 28h1v1h-1zM21 28h9v1h-9zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM10 29h4v1h-4zM15 29h2v1h-2zM21 29h2v1h-2zM25 29h1v1h-1zM27 29h2v1h-2zM31 29h1v1h-1zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h2v1h-2zM12 30h3v1h-3zM16 30h2v1h-2zM22 30h2v1h-2zM28 30h1v1h-1zM30 30h3v1h-3zM0 31h1v1h-1zM6 31h1v1h-1zM9 31h6v1h-6zM19 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM0 32h7v1h-7zM9 32h1v1h-1zM12 32h1v1h-1zM15 32h6v1h-6zM24 32h3v1h-3zM28 32h3v1h-3zM32 32h1v1h-1z" fill="#0D0020"/></svg></div>
+      <div class="url">theshiveringsheep.ca</div>
+      <div class="email">janet@theshiveringsheep.ca</div>
+      <div class="footnote">Hand-knit &middot; Felted &middot; One of a kind</div>
+    </div>
+  </div>
+</div>
+<script>
+  /* table-sign.html#letter lays the 5 x 7 sign on a letter page with cut marks.
+     The sign is drawn with 1/8 in bleed, so the marks sit 1/8 in inside its edges. */
+  if (location.hash === '#letter') {
+    document.body.classList.add('letter');
+    const st = document.createElement('style');
+    st.textContent = '@page{ size:8.5in 11in; margin:0; }';
+    document.head.appendChild(st);
+    const page = document.querySelector('.page');
+    const L = 1.625 + .125, T = 1.875 + .125, R = L + 5, B = T + 7, len = .35, gap = .2;
+    const add = (x, y, w, h) => { const m = document.createElement('div'); m.className = 'mark';
+      Object.assign(m.style, { left: x + 'in', top: y + 'in', width: w + 'in', height: h + 'in' }); page.appendChild(m); };
+    for (const x of [L, R]) { add(x - .004, T - .125 - gap - len, .008, len); add(x - .004, B + .125 + gap, .008, len); }
+    for (const y of [T, B]) { add(L - .125 - gap - len, y - .004, len, .008); add(R + .125 + gap, y - .004, len, .008); }
+    const h = document.createElement('div'); h.className = 'hint';
+    h.textContent = 'Cut along the lines the corner marks point to: the finished sign is 5 x 7 in.';
+    page.appendChild(h);
+  }
+</script>
+</body>
+</html>

@@ -71,6 +71,7 @@ For the **December craft show**. Files are in `print-materials/`, kept off the p
 |---|---|---|
 | Business cards | 3.5 × 2 in, **double-sided** | `business-cards.pdf` |
 | Booth banner | Vinyl banner **6 ft × 2 ft**, hemmed with grommets | `booth-banner.pdf` |
+| Table sign with QR code (print at home) | 5 × 7 in on letter card stock with cut marks; QR to theshiveringsheep.ca, plus the email address. Tested to scan | `table-sign-print-at-home.pdf` (`table-sign.pdf` has bleed, for ordering) |
 | Show price list (print at home) | Letter, 7 pages: every bag with photo, price, sold box, plus blank rows and a sign for the card reader | `show-price-list.pdf` (rebuild from `show-price-list.html` if bags or prices change) |
 
 Both match the website — Caveat wordmark in the pink/purple/turquoise gradient on `#0D0020`.
