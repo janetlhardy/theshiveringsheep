@@ -16,6 +16,9 @@ and from `table-sign.html` (the 5 x 7 QR sign for the table):
     table-sign.pdf                     ← 5.25 x 7.25 in with bleed, to order printed
     table-sign-print-at-home.pdf       ← the sign at actual size on letter, with cut marks
 
+and from `shelf-sign.html`:
+    shelf-sign.pdf                     ← letter-size sign for an 8.5 x 11 acrylic stand
+
 The single-sided files exist because VistaPrint's business-card flow asks for
 the front and the back separately. Handing it a 2-page PDF leaves you trying to
 work out which page went where, which is exactly the confusion this avoids.
@@ -90,4 +93,6 @@ if __name__ == "__main__":
     chrome("--no-pdf-header-footer", "--print-to-pdf=table-sign-print-at-home.pdf",
            f"file://{os.path.join(HERE, 'table-sign.html')}#letter")
     print("  table-sign-print-at-home.pdf")
+    print("shelf sign:")
+    to_pdf("shelf-sign.html", "shelf-sign.pdf")
     print("done.")

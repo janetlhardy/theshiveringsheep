@@ -71,6 +71,7 @@ For the **December craft show**. Files are in `print-materials/`, kept off the p
 |---|---|---|
 | Business cards | 3.5 × 2 in, **double-sided** | `business-cards.pdf` |
 | Booth banner | Vinyl banner **6 ft × 2 ft**, hemmed with grommets | `booth-banner.pdf` |
+| Shelf sign (print at home) | Letter size, for the 8.5 × 11 acrylic stand. Made at the Dec 2026 show, where there was no back wall for the banner | `shelf-sign.pdf` |
 | Table sign with QR code (print at home) | 5 × 7 in on letter card stock with cut marks; QR to theshiveringsheep.ca, plus the email address. Tested to scan | `table-sign-print-at-home.pdf` (`table-sign.pdf` has bleed, for ordering) |
 | Show price list (print at home) | Letter, 7 pages: every bag with photo, price, sold box, plus blank rows and a sign for the card reader | `show-price-list.pdf` (rebuild from `show-price-list.html` if bags or prices change) |
 
@@ -108,6 +109,18 @@ First time showing the bags, at the December 2026 gift show. Booth about **8 ft 
   Bring a mirror. Price tags on every bag. Mark the grid feet so no one trips.
 - Practise once at home on an 8 × 6 ft area taped out on the floor.
 
+### What the December 2026 show was really like (day 1, 2026-12-11)
+- The booth measured nearer **7.5 × 6 ft**, butted against the neighbours, with **no back or side walls
+  or drapes**, so nowhere to hang the banner. Janet hung black sheets on the backs of the grid walls.
+- The grid walls' feet stick out about **1 ft front and back**, and each wall is just over 2 ft wide
+  with its supports. Walls joined at an angle can't butt up: the feet clash.
+- Day 1 she used a deep V with the banner hung vertically in the gap at the point, and had nowhere to
+  sit except behind the booth. Sold one bag: **Teal Swirl**.
+- Day 2 plan: banner out; two back walls straight side by side, outer walls angled forward and staggered
+  at the corners (or feet removed at a joint and zip-tied, if it passes a push test); a **chair in a front
+  corner** by the shelf with the card reader, QR sign and price list; letter-size shelf sign instead of the
+  banner.
+
 ## Outstanding To-Dos
 - [x] Decide on products/business focus
 - [x] Build website
@@ -118,6 +131,7 @@ First time showing the bags, at the December 2026 gift show. Booth about **8 ft 
 - [ ] Add descriptions to purse cards
 - [ ] Add double-handle main photo for Chartreuse/Lavender tote
 - [ ] Take more photos of Twilight and add to website
+- [ ] After the show: remove every sold bag from the website (Teal Swirl so far)
 - [x] Business card and booth banner for the December show ✅ (2026-09-14) — `print-materials/`
 - [x] Reprice five bags and remove Petit Pois ✅ (2026-11-23)
 - [ ] Add Janet's new bags to the site (photos, names, descriptions, prices)

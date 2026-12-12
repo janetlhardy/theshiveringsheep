@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8" />
+<title>The Shivering Sheep Shelf Sign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Boogaloo&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet" />
+<style>
+  /* ────────────────────────────────────────────────────────────────
+     The Shivering Sheep — letter-size sign for an 8.5 x 11 acrylic stand.
+     Made 2026-12-12 at the December gift show, where there's no back wall
+     to hang the banner. Same look as the banner and cards.
+
+     Home printers can't print to the edge, so the dark panel deliberately
+     stops 0.25 in short of the paper all round, with rounded corners: the
+     thin white frame looks intended instead of like a printing fault.
+     ──────────────────────────────────────────────────────────────── */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root{ --pink:#FF1493; --purple:#9B30FF; --turquoise:#00CED1; --yellow:#FFD700; --dark:#0D0020; }
+  html,body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; background:#fff; }
+  @page { size:8.5in 11in; margin:0; }
+  .page{ width:8.5in; height:11in; padding:.25in; }
+  .sign{
+    position:relative; width:8in; height:10.5in; overflow:hidden; border-radius:.22in;
+    background:var(--dark); color:#fff; font-family:'Nunito',sans-serif; text-align:center;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+  }
+  .glow{ position:absolute; inset:0; z-index:0;
+    background:radial-gradient(ellipse 95% 55% at 50% 22%, #2D004D 0%, var(--dark) 70%); }
+  .safe{ position:relative; z-index:2; width:100%; padding:0 .55in; }
+  .wordmark{
+    font-family:'Caveat',cursive; font-weight:700; line-height:.92; font-size:96pt;
+    display:inline-block;   /* otherwise the letters only pick up the middle of the gradient */
+    background:linear-gradient(115deg,var(--pink) 4%,var(--purple) 52%,var(--turquoise) 96%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+  }
+  .rule{ width:4.6in; height:6px; margin:16pt auto 0; border-radius:6px;
+    background:linear-gradient(90deg,var(--pink),var(--purple),var(--turquoise)); }
+  .tagline{ font-family:'Boogaloo',cursive; font-size:30pt; letter-spacing:.03em; margin-top:14pt; color:#fff; }
+  .bags{ display:flex; justify-content:center; align-items:flex-end; gap:.12in; margin-top:26pt; }
+  .bags img{ height:1.55in; width:auto; filter:drop-shadow(0 6px 14px rgba(0,0,0,.6)); }
+  .pitch{ font-weight:800; font-size:17pt; line-height:1.5; margin-top:26pt; }
+  .pitch b{ color:var(--yellow); }
+  .url{ font-family:'Boogaloo',cursive; font-size:30pt; margin-top:24pt; color:var(--turquoise); letter-spacing:.02em; }
+</style>
+</head>
+<body>
+<div class="page"><div class="sign">
+  <div class="glow"></div>
+  <div class="safe">
+    <div class="wordmark">The Shivering<br>Sheep</div>
+    <div class="rule"></div>
+    <div class="tagline">Hand-Knit. Felted. One of a Kind.</div>
+    <div class="bags">
+      <img src="images/cut-bag-circle-back.png" alt="Blue felted bag patterned with coloured circles" />
+      <img src="images/cut-bag-purple-pink-stripe.png" alt="Purple and hot pink striped felted tote" />
+      <img src="images/cut-bag-shadow-play.png" alt="Felted shoulder bag in blocks of orange, yellow, green and blue" />
+      <img src="images/cut-bag-bullseye.png" alt="Round blue and red felted bag with a bullseye pattern" />
+    </div>
+    <div class="pitch">Bags and purses knitted by hand<br>in <b>100% wool</b>, then felted to be<br><b>strong, soft and built to last.</b></div>
+    <div class="url">theshiveringsheep.ca</div>
+  </div>
+</div></div>
+</body>
+</html>

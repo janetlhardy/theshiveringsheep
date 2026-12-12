@@ -16,6 +16,7 @@ _This folder is kept off the public website._
 | `booth-banner.pdf` | **The file you upload** | 72 × 24 in trimmed (file is 72.5 × 24.5 with bleed) | Vinyl banner, **6 ft × 2 ft**, hemmed with grommets |
 | `booth-banner.jpg` | The same banner as an image, if a site won't take the PDF | 72 × 24 in | — |
 | `table-sign-print-at-home.pdf` | **Table sign with the QR code**, at actual size on a letter page with cut marks | 5 × 7 in | Print at home on card stock, then cut |
+| `shelf-sign.pdf` | **Letter-size sign** for the 8.5 × 11 acrylic stand: name, tagline, four bags, website | 8.5 × 11 in | Print at home, Actual size |
 | `table-sign.pdf` | The same sign with bleed, if you ever want it printed professionally | 5 × 7 in (file is 5.25 × 7.25) | 5 × 7 flat card |
 
 The `.html` files are the editable source. **Edit those, then run `python3 build.py`** — it
